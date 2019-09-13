@@ -1,5 +1,23 @@
 ## StringTokenizer 와 String splite()
 
+> 코드 예시
+     StringTokenizer st = new StringTokenizer("this is a test");
+          while (st.hasMoreTokens()) {
+              System.out.println(st.nextToken());
+          }
+      
+      String[] result = "this is a test".split("\\s");
+          for (int x=0; x<result.length; x++)
+              System.out.println(result[x]);
+
+**prints the following output:**
+
+    this
+    is
+    a
+    test
+
+
 ## String
 > immutable(불변)객체.  
 String끼리의 연산이 있을 경우 새로운 String 객체를 생성하기 때문에 메모리 할당과 해제 작업이 늘어난다.  
