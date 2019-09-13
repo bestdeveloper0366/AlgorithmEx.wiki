@@ -2,12 +2,16 @@
 
 ## StringTokenizer
 > StringTokenizer 클래스는 StringTokenizer 객체를 생성하여 구분자로 문자열을 나눈 후, 나눈 문자열을 Token 단위로 접근이 가능하다.  
+
 > Class StringTokenizer  
   java.lang.Object  
   java.util.StringTokenizer  
 
 * StringTokenizer클래스에는 hasMoreElements()와 hasMoreTokens() 메소드가 있는데,  
 hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상적으로 hasMoreTokens() 사용 추천
+
+## String의 split(String regex) 메소드
+> String 객체 splite() 메소드를 이용하여 구분자를 지정하고, 지정한 구분자로 문자열을 나누고 split()의 return Type은 String 배열이다.
 
 ## StringTokenizer와 String splite() 코드 예시  
 
@@ -21,7 +25,6 @@ hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상�
               System.out.println(result[x]);
 
 **prints the following output:**
-
     this
     is
     a
