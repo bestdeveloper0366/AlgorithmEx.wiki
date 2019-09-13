@@ -1,8 +1,15 @@
 # [Java 1.8 API](https://docs.oracle.com/javase/8/docs/api/)
 
-## StringTokenizer 와 String splite()
+## StringTokenizer
+> StringTokenizer 클래스는 StringTokenizer 객체를 생성하여 구분자로 문자열을 나눈 후, 나눈 문자열을 Token 단위로 접근이 가능하다.  
+> Class StringTokenizer  
+  java.lang.Object  
+  java.util.StringTokenizer  
 
-> 코드 예시  
+* StringTokenizer클래스에는 hasMoreElements()와 hasMoreTokens() 메소드가 있는데,  
+hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상적으로 hasMoreTokens() 사용 추천
+
+## StringTokenizer와 String splite() 코드 예시  
 
      StringTokenizer st = new StringTokenizer("this is a test");
           while (st.hasMoreTokens()) {
