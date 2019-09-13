@@ -39,14 +39,15 @@ String끼리의 연산이 있을 경우 새로운 String 객체를 생성하기 
 
 ## StringBuilder
 > 문자열을 담는 mutable(가변)객체  
-> StringBuilder Method
-Append(string value) : 기존 문자열 뒤에 새로운 문자열 추가  
-Insert(int index, string value) : index위치에 value 문자열을 삽입  
-Remove(int startIndex, int length) : startIndex에서 부터 length 길이에 해당하는 문자열 삭제  
-Replace(char oldChar, char newChar) : oldChar에서 newChar로 문자열을 대체  
+### StringBuilder Method
+* Append(string value) : 기존 문자열 뒤에 새로운 문자열 추가  
+* Insert(int index, string value) : index위치에 value 문자열을 삽입  
+* Remove(int startIndex, int length) : startIndex에서 부터 length 길이에 해당하는 문자열 삭제  
+* Replace(char oldChar, char newChar) : oldChar에서 newChar로 문자열을 대체  
 
 ## StringBuffer
-> thread-safe (multiple thread 환경에서 안전한 클래스)
+> 문자열을 담는 mutable(가변)객체
+* thread-safe (multiple thread 환경에서 안전한 클래스)
 * synchronization 적용
 
 > Theard 환경에서 StringBuffer와 StringBuilder 속도 차이
@@ -83,9 +84,8 @@ Replace(char oldChar, char newChar) : oldChar에서 newChar로 문자열을 대�
          StringBuffer.length: 77780
          StringBuilder.length: 76412
 
-
-
 ## BufferedReader
+
 ## BufferedWriter
 
 ## Collection sort
