@@ -1,4 +1,4 @@
-# [Java 1.8 API DOC](https://docs.oracle.com/javase/8/docs/api/)
+# [Java 1.8 API doc](https://docs.oracle.com/javase/8/docs/api/)
 
 ## StringTokenizer
 > StringTokenizer 클래스는 StringTokenizer 객체를 생성하여 구분자로 문자열을 나눈 후, 나눈 문자열을 Token 단위로 접근이 가능하다.  
