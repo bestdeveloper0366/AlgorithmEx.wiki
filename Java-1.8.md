@@ -1,4 +1,10 @@
+## StringTokenizer 와 String splite()
+
 ## String
+> immutable(불변)객체.  
+String끼리의 연산이 있을 경우 새로운 String 객체를 생성하기 때문에 메모리 할당과 해제 작업이 늘어난다.  
+따라서 String 연산 작업이 많을 경우에는 성능적으로 좋지 않았지만, JDK 1.5 버전 이후부터 컴파일 단계에서 StringBuilder로 컴파일 하도록 변경 됨. (성능상의 큰 이슈는 없는 걸로 확인)
+
 ## StringBuilder
 ## StringBuffer
 > thread-safe (multiple thread 환경에서 안전한 클래스)
@@ -39,7 +45,6 @@
          StringBuilder.length: 76412
 
 
-## StringTokenizer
 
 ## BufferedReader
 ## BufferedWriter
