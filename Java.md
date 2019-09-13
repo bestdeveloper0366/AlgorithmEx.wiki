@@ -7,7 +7,7 @@
   java.lang.Object  
   java.util.StringTokenizer  
 
-* StringTokenizer클래스에는 hasMoreElements()와 hasMoreTokens() 메소드가 있는데,  
+* StringTokenizer클래스에는 구분자로 나눈 문자열을 접근하기 위해 hasMoreElements()와 hasMoreTokens() 메소드가 있는데,  
 hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상적으로 hasMoreTokens() 사용 추천
 
 ## String의 split(String regex) 메소드
