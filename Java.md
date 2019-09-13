@@ -1,6 +1,7 @@
 ## StringTokenizer 와 String splite()
 
-> 코드 예시
+> 코드 예시  
+
      StringTokenizer st = new StringTokenizer("this is a test");
           while (st.hasMoreTokens()) {
               System.out.println(st.nextToken());
