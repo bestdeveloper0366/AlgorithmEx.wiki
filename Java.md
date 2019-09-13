@@ -24,7 +24,8 @@ hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상�
           for (int x=0; x<result.length; x++)
               System.out.println(result[x]);
 
-**prints the following output:**
+**prints the following output:**  
+
     this
     is
     a
