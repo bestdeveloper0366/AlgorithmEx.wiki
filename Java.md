@@ -33,11 +33,18 @@ hasMoreElements()가 내부적으로 hasMoreTokens()를 호출하므로 통상�
 
 
 ## String
-> immutable(불변)객체.  
+> 문자열을 담는 immutable(불변) 객체.  
 String끼리의 연산이 있을 경우 새로운 String 객체를 생성하기 때문에 메모리 할당과 해제 작업이 늘어난다.  
 따라서 String 연산 작업이 많을 경우에는 성능적으로 좋지 않았지만, JDK 1.5 버전 이후부터 컴파일 단계에서 StringBuilder로 컴파일 하도록 변경 됨. (성능상의 큰 이슈는 없는 걸로 확인)
 
 ## StringBuilder
+> 문자열을 담는 mutable(가변)객체  
+> StringBuilder Method
+Append(string value) : 기존 문자열 뒤에 새로운 문자열 추가  
+Insert(int index, string value) : index위치에 value 문자열을 삽입  
+Remove(int startIndex, int length) : startIndex에서 부터 length 길이에 해당하는 문자열 삭제  
+Replace(char oldChar, char newChar) : oldChar에서 newChar로 문자열을 대체  
+
 ## StringBuffer
 > thread-safe (multiple thread 환경에서 안전한 클래스)
 * synchronization 적용
